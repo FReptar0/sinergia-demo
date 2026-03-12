@@ -1,0 +1,3554 @@
+{
+  "_meta": {
+    "description": "Datos semilla extraídos del presupuesto real 25570 - Baja Ferries, Taller Pichilingue",
+    "source_file": "25570_-_BAJA_FERRIES_INSTALACION_ELECTRICA_TALLER_PICHILINGUE.xlsx",
+    "extracted_date": "2026-03-11"
+  },
+  "global_config": {
+    "exchange_rate_usd": 25,
+    "supplies_factor": 0.2,
+    "fasar": 1.4682,
+    "iva_rate": 0.16,
+    "default_indutifin_pct": 40,
+    "fasar_components": {
+      "imss_pct": 27.49,
+      "infonavit_pct": 5,
+      "sar_pct": 2,
+      "aguinaldo_days": 30,
+      "aguinaldo_pct": 8.22,
+      "vacaciones_days": 15,
+      "vacaciones_pct": 4.11,
+      "otras_pct": 0,
+      "total_pct": 46.82
+    }
+  },
+  "crew_groups": [
+    {
+      "code": "GP1",
+      "name": "ING.SUPERV",
+      "description": "1 Ingeniero Supervisor",
+      "hours_per_day": 8,
+      "hourly_rate": 138.95,
+      "members": [
+        {
+          "role": "INGENIERO SUP.",
+          "biweekly_salary": 5300,
+          "pay_period_days": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "GP2",
+      "name": "1ING.SUP+1TEC+2AYUD",
+      "description": "1 Ing. Supervisor + 1 Técnico + 2 Ayudantes",
+      "hours_per_day": 10,
+      "hourly_rate": 487.44,
+      "members": [
+        {
+          "role": "INGENIERO SUP.",
+          "biweekly_salary": 5300,
+          "pay_period_days": 5,
+          "quantity": 1
+        },
+        {
+          "role": "TECNICO",
+          "biweekly_salary": 5300,
+          "pay_period_days": 5,
+          "quantity": 1
+        },
+        {
+          "role": "AYUDANTE",
+          "biweekly_salary": 3000,
+          "pay_period_days": 5,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "code": "GP3",
+      "name": "1ING.SUP+1TEC+1AYUDANTE",
+      "description": "1 Ing. Supervisor + 1 Técnico + 1 Ayudante",
+      "hours_per_day": 10,
+      "hourly_rate": 399.35,
+      "members": [
+        {
+          "role": "INGENIERO SUP.",
+          "biweekly_salary": 5300,
+          "pay_period_days": 5,
+          "quantity": 1
+        },
+        {
+          "role": "TECNICO",
+          "biweekly_salary": 5300,
+          "pay_period_days": 5,
+          "quantity": 1
+        },
+        {
+          "role": "AYUDANTE",
+          "biweekly_salary": 3000,
+          "pay_period_days": 5,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "GP4",
+      "name": "1ING.SUP+2AYUDANTE",
+      "description": "1 Ing. Supervisor + 2 Ayudantes",
+      "hours_per_day": 8,
+      "hourly_rate": 296.26,
+      "members": [
+        {
+          "role": "INGENIERO SUP.",
+          "biweekly_salary": 5300,
+          "pay_period_days": 7,
+          "quantity": 1
+        },
+        {
+          "role": "AYUDANTE",
+          "biweekly_salary": 3000,
+          "pay_period_days": 7,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "code": "GP5",
+      "name": "1ING+1AYU",
+      "description": "1 Ingeniero + 1 Ayudante",
+      "hours_per_day": 8,
+      "hourly_rate": 217.61,
+      "members": [
+        {
+          "role": "INGENIERO",
+          "biweekly_salary": 5300,
+          "pay_period_days": 7,
+          "quantity": 1
+        },
+        {
+          "role": "AYUDANTE",
+          "biweekly_salary": 3000,
+          "pay_period_days": 7,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "code": "GP6",
+      "name": "1ING.SUP+1TEC",
+      "description": "1 Ing. Supervisor + 1 Técnico",
+      "hours_per_day": 8,
+      "hourly_rate": 277.91,
+      "members": [
+        {
+          "role": "INGENIERO SUP.",
+          "biweekly_salary": 5300,
+          "pay_period_days": 7,
+          "quantity": 1
+        },
+        {
+          "role": "TECNICO",
+          "biweekly_salary": 5300,
+          "pay_period_days": 7,
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "machinery_types": [
+    {
+      "code": "Mq1",
+      "name": "RETRO",
+      "description": "Retroexcavadora",
+      "hourly_rate": 800
+    },
+    {
+      "code": "Mq2",
+      "name": "GRUA",
+      "description": "Grúa",
+      "hourly_rate": 800
+    },
+    {
+      "code": "Mq3",
+      "name": "RETRO+GRUA",
+      "description": "Retroexcavadora + Grúa",
+      "hourly_rate": 1600
+    },
+    {
+      "code": "Mq4",
+      "name": "PLATAFORMA ARTICULADA",
+      "description": "Plataforma articulada",
+      "hourly_rate": 1500
+    }
+  ],
+  "indirect_cost_config": {
+    "admin_duration_months": 6,
+    "project_duration_months": 5,
+    "central_admin": {
+      "staff": [
+        {
+          "category": "Personal directivo",
+          "role": "Gerente Gral.",
+          "monthly_salary": 30000,
+          "pct_this_project": 10
+        },
+        {
+          "category": "Personal administrativo",
+          "role": "Administ.",
+          "monthly_salary": 15000,
+          "pct_this_project": 7
+        },
+        {
+          "category": "Personal administrativo",
+          "role": "Secretaria",
+          "monthly_salary": 6000,
+          "pct_this_project": 5
+        },
+        {
+          "category": "Personal técnico",
+          "role": "Jefe Procesos",
+          "monthly_salary": 15000,
+          "pct_this_project": 20
+        },
+        {
+          "category": "Personal técnico",
+          "role": "Supervisor",
+          "monthly_salary": 10000,
+          "pct_this_project": 20
+        },
+        {
+          "category": "Otro",
+          "role": "Ventas",
+          "monthly_salary": 10000,
+          "pct_this_project": 2
+        }
+      ],
+      "travel_expenses": 12000,
+      "depreciation": [
+        {
+          "concept": "Renta edificio",
+          "monthly_cost": 8000,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Instalaciones generales",
+          "monthly_cost": 5000,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Depreciación vehículos",
+          "monthly_cost": 6500,
+          "pct_this_project": 10
+        }
+      ],
+      "external_services": [
+        {
+          "concept": "Despacho contable",
+          "monthly_cost": 4660,
+          "pct_this_project": 10
+        }
+      ],
+      "office_expenses": [
+        {
+          "concept": "Gastos admin",
+          "monthly_cost": 3000,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Papelería y útiles",
+          "monthly_cost": 1500,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Energía eléctrica",
+          "monthly_cost": 4000,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Teléfono",
+          "monthly_cost": 1800,
+          "pct_this_project": 10
+        },
+        {
+          "concept": "Otros",
+          "monthly_cost": 3000,
+          "pct_this_project": 10
+        }
+      ]
+    },
+    "field_admin": {
+      "staff": [
+        {
+          "role": "Residente general",
+          "position": "Ingeniero",
+          "monthly_salary": 20000,
+          "months": 5
+        },
+        {
+          "role": "Almacenista",
+          "position": "Aux. contable",
+          "monthly_salary": 10000,
+          "months": 5
+        },
+        {
+          "role": "Vigilancia",
+          "position": "Velador",
+          "monthly_salary": 7000,
+          "months": 5
+        }
+      ],
+      "depreciation": [
+        {
+          "concept": "Hospedaje",
+          "monthly_cost": 4500
+        },
+        {
+          "concept": "Almacén",
+          "monthly_cost": 5000
+        },
+        {
+          "concept": "Campamento",
+          "monthly_cost": 15000
+        },
+        {
+          "concept": "Vehículos",
+          "monthly_cost": 10000
+        }
+      ],
+      "freight": [
+        {
+          "concept": "Traslado de equipo",
+          "total_cost": 10000
+        },
+        {
+          "concept": "Traslado de campamento",
+          "total_cost": 5000
+        },
+        {
+          "concept": "Traslado de elementos y mobiliario",
+          "total_cost": 100000
+        }
+      ],
+      "office": [
+        {
+          "concept": "Papelería",
+          "monthly_cost": 60
+        }
+      ],
+      "preliminary_works": 15000
+    },
+    "insurance": {
+      "compliance_bond": 5000,
+      "warranty_bond": 7500
+    },
+    "financing_pct": 2,
+    "profit_pct": 9.36
+  },
+  "budget": {
+    "folio": "25570",
+    "date": "2025-12-24",
+    "client_name": "BAJA FERRIES",
+    "project_description": "SISTEMA ELECTRICO INDUSTRIAL PARA TALLER METAL MECANICA EN PICHILINGUE, LA PAZ B.C.S.",
+    "delivery_time": "6-8 SEMANAS",
+    "validity_days": 30,
+    "warranty_years": 2,
+    "payment_conditions": "63% ANTICIPO X MATERIALES Y EQUIPOS AL ORDENAR Y RESTO VS ENTREGA A SATISFACCION DEL CLIENTE.",
+    "introductory_text": "NOS PERMITIMOS PRESENTARLE EL PRESUPUESTO PARA EFECTO DE DESARROLLAR LOS TRABAJOS Y/O SUMINISTROS DESCRITOS A CONTINUACIÓN:",
+    "status": "sent",
+    "sections": [
+      {
+        "name": "DISTRIBUCION ELECTRICA PRINCIPAL",
+        "display_order": 1,
+        "items": [
+          {
+            "item_number": 1,
+            "description": "MONTAJE E INSTALACION DE TRANSFORMADOR SECO 380V. INCLUYE PUESTA A TIERRA, ZAPATAS Y CONEXIONES,FIJACIÓN, MANO DE OBRA, HERRAMIENTA Y TODO LO NECESARIO PARA SU CORRECTA EJECUCIÓN.",
+            "unit": "SERV",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 12,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TQUETES TIPO Z 3/8",
+                "quantity": 4,
+                "unit_cost": 20,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "TORNILLO 3/8",
+                "quantity": 4,
+                "unit_cost": 5,
+                "total": 20,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "VARILLA COPERWELD 5/8*10´",
+                "quantity": 1,
+                "unit_cost": 320,
+                "total": 320,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "SOLDADURA CADWELD",
+                "quantity": 1,
+                "unit_cost": 80,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "ZAPATAS A COMPRESION CAL 6 AWG",
+                "quantity": 4,
+                "unit_cost": 80,
+                "total": 320,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "TORNILLOS 3/8\"*1.5\" CON RONDANAS PLANAS Y DE PRESION",
+                "quantity": 4,
+                "unit_cost": 20,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": true,
+                "display_order": 7
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1100,
+              "integrated_unit_cost": 6949.31,
+              "integrated_total_cost": 6949.31
+            },
+            "display_order": 1
+          },
+          {
+            "item_number": 2,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ALIMENTADOR A TRANSFORMADOR 380 V CONFIGURADO 3-6F+1-6N+1-10TF+T-35MM EMT. INCLUYE ACARREOS, CABLEADOS, CANALIZACIONES EMT, ITM EN TABLERO Y ITM CAJA MOLDEADA EN LLEGADA, ACCESORIOS, FIJACIÓN, MANO DE OBRA, HERRAMIENTA Y TODO LO NECESARIO PARA SU CORRECTA EJECUCIÓN.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 16,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "CABLE THW CAL 6 AWG NEGRO",
+                "quantity": 82.5,
+                "unit_cost": 53.67,
+                "total": 4427.78,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CABLE THW CAL 6 AWG BLANCO",
+                "quantity": 27.5,
+                "unit_cost": 53.67,
+                "total": 1475.93,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "CABLE THW CAL 10 AWG VERDE",
+                "quantity": 27.5,
+                "unit_cost": 21,
+                "total": 577.5,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "TUBO EMT 35MM",
+                "quantity": 8,
+                "unit_cost": 351.13,
+                "total": 2809.04,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONECTOR RECTO 35 MM C CONTRA",
+                "quantity": 6,
+                "unit_cost": 33,
+                "total": 198,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 35MM",
+                "quantity": 2,
+                "unit_cost": 15,
+                "total": 30,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "CURVA EMT 35 MM",
+                "quantity": 2,
+                "unit_cost": 50,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "CONDULET LR 35MM",
+                "quantity": 2,
+                "unit_cost": 160.86,
+                "total": 321.72,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "ABRAZADERA UNICANAL 35MM",
+                "quantity": 24,
+                "unit_cost": 15,
+                "total": 360,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "SOPORTE UNICANAL 4X4",
+                "quantity": 2,
+                "unit_cost": 330,
+                "total": 660,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "COPLE 35MM",
+                "quantity": 10,
+                "unit_cost": 20,
+                "total": 200,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "INTERRUPTOR CAJA MOLDEADA NEMA 1",
+                "quantity": 2,
+                "unit_cost": 3572,
+                "total": 7144,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "TUBO SAPA 35 MM",
+                "quantity": 1,
+                "unit_cost": 50,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "CONECTOR RECTO 35MM TIPO SAPA",
+                "quantity": 2,
+                "unit_cost": 30,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": true,
+                "display_order": 15
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 18513.96,
+              "integrated_unit_cost": 26313.04,
+              "integrated_total_cost": 26313.04
+            },
+            "display_order": 2
+          },
+          {
+            "item_number": 3,
+            "description": "REUBICACION DE TABLERO EXISTENTE CON ITM PRINCIPAL (CCA). INCLUYE DESCONEXIONES, RETIRO, REINSTALACION, ADECUACIONES DE CANALIZACIONES, ACOMODO DE CABLEADOS, IDENTIFICACION DE CIRCUITOS, CONEXIONES Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "SERV",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 30,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "ACCESORIOS Y CONECTORES",
+                "quantity": 1,
+                "unit_cost": 500,
+                "total": 500,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "TAQUETES TIPO Z",
+                "quantity": 6,
+                "unit_cost": 20,
+                "total": 120,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "ESPARRAGO",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "SINCHOS PLASTICOS",
+                "quantity": 20,
+                "unit_cost": 2.5,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "JUEGO DE TUERCAS, RONDANAS PLANAS Y DE PRESION",
+                "quantity": 6,
+                "unit_cost": 10,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "CINTA AISLANTE",
+                "quantity": 0.5,
+                "unit_cost": 150,
+                "total": 75,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "JGO SEÑALETICA",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBERIA",
+                "quantity": 1,
+                "unit_cost": 150,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": true,
+                "display_order": 9
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1355,
+              "integrated_unit_cost": 15978.27,
+              "integrated_total_cost": 15978.27
+            },
+            "display_order": 3
+          },
+          {
+            "item_number": 4,
+            "description": "ADECUACION DE CIRCUITO ALIMENTADOR EXISTENTE CONFIGURADO 3-4/0F+1-4/0N+1-4TF+T-63MM  PARA DOTAR DE ENERGIA A TABLERO CCA. INCLUYE DESCONEXIONES, CONEXIONES, ACOMODOS, PASO DE MUROS Y RESANES, MANO DE OBRA, ACCESORIOS Y MATERIALES, Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "SERV",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 16,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "SINCHOS PLASTICOS",
+                "quantity": 20,
+                "unit_cost": 2.5,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CINTA DE AISLAR",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 1000,
+                "total": 1000,
+                "is_supplies": true,
+                "display_order": 3
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1250,
+              "integrated_unit_cost": 9049.08,
+              "integrated_total_cost": 9049.08
+            },
+            "display_order": 4
+          },
+          {
+            "item_number": 5,
+            "description": "SUMINISTRO, MONTAJE E INSTALACION DE TRANSFORMADOR SECO 30 kVA, 220/127V-440V. INCLUYE PUESTA A TIERRA, ZAPATAS Y CONEXIONES, FIJACIÓN, MANO DE OBRA, HERRAMIENTA Y TODO LO NECESARIO PARA SU CORRECTA EJECUCIÓN.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 12,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TQUETES TIPO Z 3/8",
+                "quantity": 4,
+                "unit_cost": 20,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "TORNILLO 3/8",
+                "quantity": 4,
+                "unit_cost": 5,
+                "total": 20,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "VARILLA COPERWELD 5/8*10´",
+                "quantity": 1,
+                "unit_cost": 320,
+                "total": 320,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "SOLDADURA CADWELD",
+                "quantity": 1,
+                "unit_cost": 80,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "ZAPATAS A COMPRESION 1/0 AWG",
+                "quantity": 4,
+                "unit_cost": 160,
+                "total": 640,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "TORNILLOS 3/8\"*1.5\" CON RONDANAS PLANAS Y DE PRESION",
+                "quantity": 4,
+                "unit_cost": 20,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "TRANSFORMADOR SECO 30 KVA 220 / 440 V",
+                "quantity": 1,
+                "unit_cost": 20250,
+                "total": 20250,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": true,
+                "display_order": 8
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 21670,
+              "integrated_unit_cost": 27519.31,
+              "integrated_total_cost": 27519.31
+            },
+            "display_order": 5
+          },
+          {
+            "item_number": 6,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ALIMENTADOR A TRANSFORMADOR 440 V CONFIGURADO 3-1/0F+1-1/0N+1-8TF+T-53 MM EMT. INCLUYE ACARREOS, CABLEADOS, CANALIZACIONES EMT, ITM EN TABLERO, ACCESORIOS, FIJACIÓN, MANO DE OBRA, HERRAMIENTA Y TODO LO NECESARIO PARA SU CORRECTA EJECUCIÓN.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 5,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "CABLE THW CAL 1/0 AWG NEGRO",
+                "quantity": 9.9,
+                "unit_cost": 178.76,
+                "total": 1769.71,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CABLE THW CAL 1/0 AWG BLANCO",
+                "quantity": 3.3,
+                "unit_cost": 178.76,
+                "total": 589.9,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "CABLE THW CAL 8 AWG VERDE",
+                "quantity": 3.3,
+                "unit_cost": 33.62,
+                "total": 110.95,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "TUBO EMT 53MM",
+                "quantity": 0.5,
+                "unit_cost": 444.25,
+                "total": 222.12,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONECTOR RECTO 53 MM C CONTRA",
+                "quantity": 2,
+                "unit_cost": 67,
+                "total": 134,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 53 MM",
+                "quantity": 2,
+                "unit_cost": 30,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "CURVA EMT 53 MM",
+                "quantity": 1,
+                "unit_cost": 123.5,
+                "total": 123.5,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "CONDULET LR 53MM",
+                "quantity": 0,
+                "unit_cost": 80,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "ABRAZADERA UNICANAL 53MM",
+                "quantity": 3,
+                "unit_cost": 12,
+                "total": 36,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "SOPORTE UNICANAL 4X4",
+                "quantity": 0.5,
+                "unit_cost": 300,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "COPLE 35MM",
+                "quantity": 0,
+                "unit_cost": 20,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "INTERRUPTOR 3X70",
+                "quantity": 1,
+                "unit_cost": 2150.86,
+                "total": 2150.86,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "TUBO SAPA 53 MM",
+                "quantity": 1.5,
+                "unit_cost": 75,
+                "total": 112.5,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "CONECTOR RECTO 53MM TIPO SAPA",
+                "quantity": 2,
+                "unit_cost": 50,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": true,
+                "display_order": 15
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 5759.55,
+              "integrated_unit_cost": 8196.76,
+              "integrated_total_cost": 8196.76
+            },
+            "display_order": 6
+          },
+          {
+            "item_number": 7,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ALIMENTADOR A TABLERO CCB (440 V) CONFIGURADO 3-6F+1-6N+1-10TF+T-35MM EMT. INCLUYE ACARREOS, CABLEADOS, CANALIZACIONES EMT, ACCESORIOS, FIJACIÓN, MANO DE OBRA, HERRAMIENTA Y TODO LO NECESARIO PARA SU CORRECTA EJECUCIÓN.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 2,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "CABLE THW CAL 6 AWG NEGRO",
+                "quantity": 9.9,
+                "unit_cost": 53.67,
+                "total": 531.33,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CABLE THW CAL 6 AWG BLANCO",
+                "quantity": 3.3,
+                "unit_cost": 53.67,
+                "total": 177.11,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "CABLE THW CAL 8 AWG VERDE",
+                "quantity": 3.3,
+                "unit_cost": 33.62,
+                "total": 110.95,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "TUBO EMT 35MM",
+                "quantity": 0.5,
+                "unit_cost": 351.13,
+                "total": 175.56,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONECTOR RECTO 35 MM C CONTRA",
+                "quantity": 2,
+                "unit_cost": 15,
+                "total": 30,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 35 MM",
+                "quantity": 2,
+                "unit_cost": 10,
+                "total": 20,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "CURVA EMT 35 MM",
+                "quantity": 1,
+                "unit_cost": 50,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "CONDULET LR 35 MM",
+                "quantity": 0,
+                "unit_cost": 50,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "ABRAZADERA UNICANAL 35 MM",
+                "quantity": 3,
+                "unit_cost": 15,
+                "total": 45,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "SOPORTE UNICANAL 4X4",
+                "quantity": 0.5,
+                "unit_cost": 330,
+                "total": 165,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "COPLE 35MM",
+                "quantity": 0,
+                "unit_cost": 20,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "INTERRUPTOR CAJA MOLDEADA NEMA 1",
+                "quantity": 1,
+                "unit_cost": 500,
+                "total": 500,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "TUBO SAPA 35 MM",
+                "quantity": 1.5,
+                "unit_cost": 50,
+                "total": 75,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "CONECTOR RECTO 35 MM TIPO SAPA",
+                "quantity": 2,
+                "unit_cost": 30,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": true,
+                "display_order": 15
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 2039.96,
+              "integrated_unit_cost": 3014.84,
+              "integrated_total_cost": 3014.84
+            },
+            "display_order": 7
+          },
+          {
+            "item_number": 8,
+            "description": "SUMINISTRO E INSTALACION DE TABLERO CCB (440V) 3F-4H,  CON ZAPATAS PRINCIPALES, TIPO SOBREPONER, NEMA 1, MCA. SQD. INCLUYE ACARREO, MANO DE OBRA, MATERIALES, ACOMODO DE CABLEADOS , ACCESORIOS DE FIJACION Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 12,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TABLERO NEMA 1 NF184L100S",
+                "quantity": 1,
+                "unit_cost": 13863.21,
+                "total": 13863.21,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "TAQUETES TIPO Z",
+                "quantity": 6,
+                "unit_cost": 20,
+                "total": 120,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "ESPARRAGO",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "SINCHOS PLASTICOS",
+                "quantity": 20,
+                "unit_cost": 2.5,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "JUEGO DE TUERCAS, RONDANAS PLANAS Y DE PRESION",
+                "quantity": 6,
+                "unit_cost": 10,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "CINTA AISLANTE",
+                "quantity": 0.5,
+                "unit_cost": 150,
+                "total": 75,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "JGO SEÑALETICA",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": true,
+                "display_order": 8
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 14568.21,
+              "integrated_unit_cost": 20417.52,
+              "integrated_total_cost": 20417.52
+            },
+            "display_order": 8
+          }
+        ]
+      },
+      {
+        "name": "INSTALACION ELECTRICA 220 V",
+        "display_order": 2,
+        "items": [
+          {
+            "item_number": 9,
+            "description": "SUMINISTROS Y CONSTRUCCION DE SALIDA ELECTRICA TIPO CONTACTO DE USO GENERAL 120V 20A, DE CIRCUITO A1. INCLUYE CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS, BREAKE Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 4,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 4,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 2.5,
+                "unit_cost": 145.14,
+                "total": 362.84,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 1,
+                "unit_cost": 16.66,
+                "total": 16.66,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 2,
+                "unit_cost": 0.94,
+                "total": 1.88,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 2,
+                "unit_cost": 6.06,
+                "total": 12.12,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 0.5,
+                "unit_cost": 100,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 1,
+                "unit_cost": 72.54,
+                "total": 72.54,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 5,
+                "unit_cost": 4.63,
+                "total": 23.15,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 0.5,
+                "unit_cost": 300,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 1,
+                "unit_cost": 3.08,
+                "total": 3.08,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.25,
+                "unit_cost": 107.22,
+                "total": 26.81,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO DOBLE POLARIZADO 15A. LEVITON",
+                "quantity": 1,
+                "unit_cost": 20,
+                "total": 20,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 15AMP QO15",
+                "quantity": 0.25,
+                "unit_cost": 197.41,
+                "total": 49.35,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 16.5,
+                "unit_cost": 11.39,
+                "total": 187.9,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "INTERRUPTOR EDB34015",
+                "quantity": 0,
+                "unit_cost": 2888,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 8.25,
+                "unit_cost": 11.39,
+                "total": 93.95,
+                "is_supplies": false,
+                "display_order": 21
+              },
+              {
+                "description": "CAJA 4X4 POR TAPA METALICA\"",
+                "quantity": 0,
+                "unit_cost": 500,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 22
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 245.33,
+                "total": 245.33,
+                "is_supplies": true,
+                "display_order": 23
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1472.01,
+              "integrated_unit_cost": 3421.78,
+              "integrated_total_cost": 13687.12
+            },
+            "display_order": 1
+          },
+          {
+            "item_number": 10,
+            "description": "SUMINISTROS Y CONSTRUCCION DE SALIDA ELECTRICA TIPO CONTACTO DE USO GENERAL 220V 30A. MONOFASICO, DE CIRCUITO A2.  INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 2,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 4,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 5,
+                "unit_cost": 145.14,
+                "total": 725.69,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 3,
+                "unit_cost": 16.66,
+                "total": 49.99,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 0.94,
+                "total": 3.76,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 5,
+                "unit_cost": 6.06,
+                "total": 30.3,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 12,
+                "unit_cost": 4.63,
+                "total": 55.55,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1,
+                "unit_cost": 300,
+                "total": 300,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.08,
+                "total": 6.16,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO OJO CHINO 30A. LEVITON",
+                "quantity": 1,
+                "unit_cost": 280.17,
+                "total": 280.17,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 20AMP QO220",
+                "quantity": 0.5,
+                "unit_cost": 521.55,
+                "total": 260.78,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 33,
+                "unit_cost": 18.05,
+                "total": 595.71,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 18,
+                "unit_cost": 18.05,
+                "total": 324.9,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 61.76,
+                "total": 61.76,
+                "is_supplies": true,
+                "display_order": 21
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 3149.85,
+              "integrated_unit_cost": 5099.62,
+              "integrated_total_cost": 10199.24
+            },
+            "display_order": 2
+          },
+          {
+            "item_number": 11,
+            "description": "SUMINISTROS Y CONSTRUCCION DE SALIDA ELECTRICA TIPO CONTACTO DE USO GENERAL 220V 30A. TRIFASICO, DE CIRCUITO A12. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 2,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 4,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 4.25,
+                "unit_cost": 145.14,
+                "total": 616.84,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 2,
+                "unit_cost": 16.66,
+                "total": 33.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 0.94,
+                "total": 3.76,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 6.06,
+                "total": 24.24,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 10,
+                "unit_cost": 4.63,
+                "total": 46.29,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1,
+                "unit_cost": 300,
+                "total": 300,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.08,
+                "total": 6.16,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO 220v 3f 30A media vuelta. LEVITON",
+                "quantity": 1,
+                "unit_cost": 659.48,
+                "total": 659.48,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 30AMP QO330",
+                "quantity": 0.5,
+                "unit_cost": 1789.66,
+                "total": 894.83,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 45,
+                "unit_cost": 18.05,
+                "total": 812.33,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 15,
+                "unit_cost": 18.05,
+                "total": 270.75,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 82.46,
+                "total": 82.46,
+                "is_supplies": true,
+                "display_order": 21
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 4205.55,
+              "integrated_unit_cost": 6155.32,
+              "integrated_total_cost": 12310.64
+            },
+            "display_order": 3
+          },
+          {
+            "item_number": 12,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 220V 30A. TRIFASICO CONFIGURADO CON 3-10F+1-10TF+T-16MM CORRESPONDIENTE A CIRCUITO A3. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 9,
+                "unit_cost": 145.14,
+                "total": 1306.24,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 5,
+                "unit_cost": 16.66,
+                "total": 83.32,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 8,
+                "unit_cost": 0.94,
+                "total": 7.52,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 9,
+                "unit_cost": 6.06,
+                "total": 54.54,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 20,
+                "unit_cost": 4.63,
+                "total": 92.59,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 2,
+                "unit_cost": 300,
+                "total": 600,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 5,
+                "unit_cost": 3.08,
+                "total": 15.39,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 1,
+                "unit_cost": 107.22,
+                "total": 107.22,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO 220v 3f 30A media vuelta. LEVITON",
+                "quantity": 1,
+                "unit_cost": 659.48,
+                "total": 659.48,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 30AMP QO330",
+                "quantity": 1,
+                "unit_cost": 1789.66,
+                "total": 1789.66,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 97.2,
+                "unit_cost": 18.05,
+                "total": 1754.63,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 32.4,
+                "unit_cost": 18.05,
+                "total": 584.82,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 0,
+                "unit_cost": 149.14,
+                "total": 0,
+                "is_supplies": true,
+                "display_order": 21
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 372.84,
+                "total": 372.84,
+                "is_supplies": true,
+                "display_order": 22
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 7829.72,
+              "integrated_unit_cost": 12704.15,
+              "integrated_total_cost": 12704.15
+            },
+            "display_order": 4
+          },
+          {
+            "item_number": 13,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 120V 15A CONFIGURADO CON 1-12F+1-12N+1-12TF+T-16MM CORRESPONDIENTE A CIRCUITO A5. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 4,
+                "unit_cost": 145.14,
+                "total": 580.55,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 2,
+                "unit_cost": 16.66,
+                "total": 33.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 2,
+                "unit_cost": 0.94,
+                "total": 1.88,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 6.06,
+                "total": 24.24,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 1,
+                "unit_cost": 72.54,
+                "total": 72.54,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 10,
+                "unit_cost": 4.63,
+                "total": 46.29,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1,
+                "unit_cost": 300,
+                "total": 300,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.08,
+                "total": 6.16,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO DOBLE POLARIZADO 15A. LEVITON",
+                "quantity": 1,
+                "unit_cost": 30,
+                "total": 30,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 15AMP QO15",
+                "quantity": 1,
+                "unit_cost": 197.41,
+                "total": 197.41,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 28.6,
+                "unit_cost": 11.39,
+                "total": 325.69,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "INTERRUPTOR EDB34015",
+                "quantity": 0,
+                "unit_cost": 2888,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 14.3,
+                "unit_cost": 11.39,
+                "total": 162.85,
+                "is_supplies": false,
+                "display_order": 21
+              },
+              {
+                "description": "CAJA 4X4 POR TAPA METALICA\"",
+                "quantity": 1,
+                "unit_cost": 250,
+                "total": 250,
+                "is_supplies": false,
+                "display_order": 22
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 150,
+                "total": 150,
+                "is_supplies": true,
+                "display_order": 23
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 2490.95,
+              "integrated_unit_cost": 7365.37,
+              "integrated_total_cost": 7365.37
+            },
+            "display_order": 5
+          },
+          {
+            "item_number": 14,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 120V 40A CONFIGURADO CON 1-8F+1-8N+1-10TF+T-21MM CORRESPONDIENTE A CIRCUITO A6. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 8,
+                "unit_cost": 145.14,
+                "total": 1161.1,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 3,
+                "unit_cost": 16.66,
+                "total": 49.99,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 8,
+                "unit_cost": 0.94,
+                "total": 7.52,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 9,
+                "unit_cost": 6.06,
+                "total": 54.54,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 18,
+                "unit_cost": 4.63,
+                "total": 83.33,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1.5,
+                "unit_cost": 300,
+                "total": 450,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 5,
+                "unit_cost": 3.08,
+                "total": 15.39,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 1,
+                "unit_cost": 107.22,
+                "total": 107.22,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO 120v/250 1f 30A media vuelta. LEVITON",
+                "quantity": 1,
+                "unit_cost": 659.48,
+                "total": 659.48,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 40AMP QO140",
+                "quantity": 1,
+                "unit_cost": 197.41,
+                "total": 197.41,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 8 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 60,
+                "unit_cost": 33.62,
+                "total": 2017.2,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 30,
+                "unit_cost": 18.05,
+                "total": 541.5,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 0,
+                "unit_cost": 250,
+                "total": 0,
+                "is_supplies": true,
+                "display_order": 21
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 143.65,
+                "total": 143.65,
+                "is_supplies": true,
+                "display_order": 22
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 5889.82,
+              "integrated_unit_cost": 10764.24,
+              "integrated_total_cost": 10764.24
+            },
+            "display_order": 6
+          },
+          {
+            "item_number": 15,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 220V 15A TRIFASICO CONFIGURADO CON 3-12F+1-12N+1-12TF+T-21MM CORRESPONDIENTE A CIRCUITO A7 Y A9. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 2,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 6,
+                "unit_cost": 145.14,
+                "total": 870.83,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 2,
+                "unit_cost": 16.66,
+                "total": 33.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 8,
+                "unit_cost": 0.94,
+                "total": 7.52,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 6,
+                "unit_cost": 6.06,
+                "total": 36.36,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 3,
+                "unit_cost": 60.81,
+                "total": 182.43,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 15,
+                "unit_cost": 4.63,
+                "total": 69.44,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1,
+                "unit_cost": 300,
+                "total": 300,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 3,
+                "unit_cost": 3.08,
+                "total": 9.23,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO 15A media vuelta. LEVITON",
+                "quantity": 1,
+                "unit_cost": 464.66,
+                "total": 464.66,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 30AMP QO330",
+                "quantity": 0,
+                "unit_cost": 197.41,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 59.4,
+                "unit_cost": 11.39,
+                "total": 676.44,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "INTERRUPTOR QO330",
+                "quantity": 1,
+                "unit_cost": 1790.52,
+                "total": 1790.52,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 19.8,
+                "unit_cost": 11.39,
+                "total": 225.48,
+                "is_supplies": false,
+                "display_order": 21
+              },
+              {
+                "description": "CAJA 4X4 POR TAPA METALICA\"",
+                "quantity": 1,
+                "unit_cost": 250,
+                "total": 250,
+                "is_supplies": false,
+                "display_order": 22
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 132.76,
+                "total": 132.76,
+                "is_supplies": true,
+                "display_order": 23
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 5443.27,
+              "integrated_unit_cost": 10317.7,
+              "integrated_total_cost": 20635.39
+            },
+            "display_order": 7
+          },
+          {
+            "item_number": 16,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 220V 30A MONOFASICO, CONFIGURADO CON 2-10F+1-10N+1-10TF+T-21MM CORRESPONDIENTE A CIRCUITO A8. INCLUYE BREAKE,  CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 3.5,
+                "unit_cost": 145.14,
+                "total": 507.98,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 2,
+                "unit_cost": 16.66,
+                "total": 33.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 0.94,
+                "total": 3.76,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 3,
+                "unit_cost": 6.06,
+                "total": 18.18,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 1,
+                "unit_cost": 60.81,
+                "total": 60.81,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 8,
+                "unit_cost": 4.63,
+                "total": 37.03,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 0.5,
+                "unit_cost": 300,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.08,
+                "total": 6.16,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO OJO CHINO 20A. LEVITON",
+                "quantity": 1,
+                "unit_cost": 280.17,
+                "total": 280.17,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 30AMP QO230",
+                "quantity": 1,
+                "unit_cost": 521.55,
+                "total": 521.55,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 22,
+                "unit_cost": 18.05,
+                "total": 397.14,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 12,
+                "unit_cost": 18.05,
+                "total": 216.6,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 0,
+                "unit_cost": 52.54,
+                "total": 0,
+                "is_supplies": true,
+                "display_order": 21
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 262.7,
+                "total": 262.7,
+                "is_supplies": true,
+                "display_order": 22
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 2889.68,
+              "integrated_unit_cost": 7764.11,
+              "integrated_total_cost": 7764.11
+            },
+            "display_order": 8
+          },
+          {
+            "item_number": 17,
+            "description": "SUMINISTROS Y CONSTRUCCION DE SALIDA ELECTRICA DE ILUMINACION 120V 15A, DE CIRCUITO A11. INCLUYE BREAKE, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 6,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 4,
+            "machinery_type_code": "Mq2",
+            "machinery_hours_per_unit": 0.5,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 2,
+                "unit_cost": 145.14,
+                "total": 290.28,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 0.5,
+                "unit_cost": 16.66,
+                "total": 8.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 1,
+                "unit_cost": 0.94,
+                "total": 0.94,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 2,
+                "unit_cost": 6.06,
+                "total": 12.12,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 0.5,
+                "unit_cost": 100,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 1,
+                "unit_cost": 40,
+                "total": 40,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 0.5,
+                "unit_cost": 72.54,
+                "total": 36.27,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 0.5,
+                "unit_cost": 60.81,
+                "total": 30.41,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 0,
+                "unit_cost": 4.63,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1,
+                "unit_cost": 300,
+                "total": 300,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 5,
+                "unit_cost": 3.08,
+                "total": 15.39,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO DOBLE POLARIZADO 15A. LEVITON",
+                "quantity": 0,
+                "unit_cost": 30,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 1,
+                "unit_cost": 9.32,
+                "total": 9.32,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 15AMP QO15",
+                "quantity": 0.17,
+                "unit_cost": 197.41,
+                "total": 33.56,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 19.25,
+                "unit_cost": 11.39,
+                "total": 219.22,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "INTERRUPTOR EDB34015",
+                "quantity": 0,
+                "unit_cost": 2888,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 7.7,
+                "unit_cost": 11.39,
+                "total": 87.69,
+                "is_supplies": false,
+                "display_order": 21
+              },
+              {
+                "description": "CAJA 4X4 POR TAPA METALICA\"",
+                "quantity": 1,
+                "unit_cost": 250,
+                "total": 250,
+                "is_supplies": false,
+                "display_order": 22
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 0,
+                "unit_cost": 150,
+                "total": 0,
+                "is_supplies": true,
+                "display_order": 23
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 144.34,
+                "total": 144.34,
+                "is_supplies": true,
+                "display_order": 24
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1587.73,
+              "integrated_unit_cost": 3937.5,
+              "integrated_total_cost": 23624.98
+            },
+            "display_order": 9
+          },
+          {
+            "item_number": 18,
+            "description": "SUMINISTRO E INSTALACION DE LUMINARIA SUSPENDIDA LED 100W, 120V DE CIRCUITO A11. INCLUYE MANIOBRAS, COLGANTEO, CABLE ARMADO DE INTERCONEXION, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 6,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 2,
+            "machinery_type_code": "Mq2",
+            "machinery_hours_per_unit": 0.5,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "LUMINARIA INDUSTRIAL LED COLGANTE TIPO UFO 200W",
+                "quantity": 1,
+                "unit_cost": 1550,
+                "total": 1550,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CADENA",
+                "quantity": 3,
+                "unit_cost": 20,
+                "total": 60,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "OTRO",
+                "quantity": 1,
+                "unit_cost": 150,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 0,
+                "total": 0,
+                "is_supplies": true,
+                "display_order": 4
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 1760,
+              "integrated_unit_cost": 3134.88,
+              "integrated_total_cost": 18809.31
+            },
+            "display_order": 10
+          }
+        ]
+      },
+      {
+        "name": "INSTALACION ELECTRICA 440 V",
+        "display_order": 3,
+        "items": [
+          {
+            "item_number": 19,
+            "description": "SUMINISTROS Y CONSTRUCCION DE CIRCUITO ELECTRICO 440V 15A TRIFASICO CONFIGURADO CON 3-12F+1-12TF+T-21MM CORRESPONDIENTE A CIRCUITOS B1, B2 Y B3. INCLUYE CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 3,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 10,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 7.5,
+                "unit_cost": 145.14,
+                "total": 1088.53,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 2,
+                "unit_cost": 16.66,
+                "total": 33.33,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 8,
+                "unit_cost": 0.94,
+                "total": 7.52,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 2,
+                "unit_cost": 3.13,
+                "total": 6.26,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 7,
+                "unit_cost": 6.06,
+                "total": 42.42,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 1,
+                "unit_cost": 100,
+                "total": 100,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 2,
+                "unit_cost": 40,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 2,
+                "unit_cost": 72.54,
+                "total": 145.09,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 3,
+                "unit_cost": 60.81,
+                "total": 182.43,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 20,
+                "unit_cost": 4.63,
+                "total": 92.59,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 1.5,
+                "unit_cost": 300,
+                "total": 450,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 15,
+                "unit_cost": 3.08,
+                "total": 46.16,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO OJO CHINO 20A. LEVITON",
+                "quantity": 0,
+                "unit_cost": 43.1,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 0,
+                "unit_cost": 9.32,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR TERMOMAGNETICO TIPO QO DE 15AMP QO15",
+                "quantity": 0,
+                "unit_cost": 197.41,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 72.6,
+                "unit_cost": 11.39,
+                "total": 826.76,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "INTERRUPTOR EDB34015",
+                "quantity": 1,
+                "unit_cost": 2888,
+                "total": 2888,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "CABLE CALIBRE 12 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 24.2,
+                "unit_cost": 11.39,
+                "total": 275.59,
+                "is_supplies": false,
+                "display_order": 21
+              },
+              {
+                "description": "CAJA 4X4 POR TAPA METALICA\"",
+                "quantity": 1,
+                "unit_cost": 500,
+                "total": 500,
+                "is_supplies": false,
+                "display_order": 22
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 681.83,
+                "total": 681.83,
+                "is_supplies": true,
+                "display_order": 23
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 7500.12,
+              "integrated_unit_cost": 12374.54,
+              "integrated_total_cost": 37123.63
+            },
+            "display_order": 1
+          },
+          {
+            "item_number": 20,
+            "description": "SUMINISTROS Y CONSTRUCCION DE SALIDA ELECTRICA 440V 30A TRIFASICO CONFIGURADO CON 3-10F+1-10TF+T-21MM CORRESPONDIENTE A CIRCUITOS B4. INCLUYE DESCONECTADOR DE NAVAJAS NEMA 1, CANALIZACIONES EMT, MATERIALES DE FIJACION, ACCESORIOS DE CONEXIÓN, CABLEADOS, CAJAS Y LO NECESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "PZA",
+            "quantity": 2,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 6,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 40,
+            "materials": [
+              {
+                "description": "TUBERIA STEEL PARED GRUESA 1/2\"",
+                "quantity": 4.5,
+                "unit_cost": 145.14,
+                "total": 653.1299999999999,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "CURVA IMC 1/2\"",
+                "quantity": 1.5,
+                "unit_cost": 16.66,
+                "total": 24.990000000000002,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "TAPA CIEGA 2X4 BLANCA",
+                "quantity": 0,
+                "unit_cost": 9.94,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "CAJA PARA CANALETA 2X4 OK 1/2\"",
+                "quantity": 0,
+                "unit_cost": 26.72,
+                "total": 0,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "CONTRAS METALICAS 1/2\"",
+                "quantity": 4,
+                "unit_cost": 0.94,
+                "total": 3.76,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "MONITOR 1/2\"",
+                "quantity": 1,
+                "unit_cost": 3.13,
+                "total": 3.13,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "COPLES ROSCADOS 1/2\"",
+                "quantity": 2.5,
+                "unit_cost": 6.06,
+                "total": 15.149999999999999,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "TUBO LICUATITE 1/2\"",
+                "quantity": 0.5,
+                "unit_cost": 100,
+                "total": 50,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CONECTOR LICUATITE RECTO 1/2\"",
+                "quantity": 1,
+                "unit_cost": 40,
+                "total": 40,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "CONDULET",
+                "quantity": 1,
+                "unit_cost": 72.54,
+                "total": 72.54,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "PIJAS AUTOROSCABLES 3/8\"",
+                "quantity": 0.5,
+                "unit_cost": 60.81,
+                "total": 30.405,
+                "is_supplies": false,
+                "display_order": 11
+              },
+              {
+                "description": "ABRAZADERAS UNICANAL 1/2\" P.G",
+                "quantity": 6,
+                "unit_cost": 4.63,
+                "total": 27.78,
+                "is_supplies": false,
+                "display_order": 12
+              },
+              {
+                "description": "UNICANAL PERFORADO DE 2X4",
+                "quantity": 0.5,
+                "unit_cost": 300,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 13
+              },
+              {
+                "description": "ABRAZADERAS CLIP 1/2\"",
+                "quantity": 2.5,
+                "unit_cost": 3.08,
+                "total": 7.7,
+                "is_supplies": false,
+                "display_order": 14
+              },
+              {
+                "description": "BOLSA DE TAQUETES PARA TABLAROCA 1/4 C/PIJAS",
+                "quantity": 0.5,
+                "unit_cost": 107.22,
+                "total": 53.61,
+                "is_supplies": false,
+                "display_order": 15
+              },
+              {
+                "description": "CONTACTO OJO CHINO 20A. LEVITON",
+                "quantity": 0.5,
+                "unit_cost": 43.1,
+                "total": 21.55,
+                "is_supplies": false,
+                "display_order": 16
+              },
+              {
+                "description": "TAPA 2X4 PARA CONTACTO",
+                "quantity": 0.5,
+                "unit_cost": 9.32,
+                "total": 4.66,
+                "is_supplies": false,
+                "display_order": 17
+              },
+              {
+                "description": "INTERRUPTOR EDB34030",
+                "quantity": 0.5,
+                "unit_cost": 2888,
+                "total": 1444,
+                "is_supplies": false,
+                "display_order": 18
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR NEGRO THW-LLS INDIANA",
+                "quantity": 44.55,
+                "unit_cost": 18.05,
+                "total": 804.1274999999999,
+                "is_supplies": false,
+                "display_order": 19
+              },
+              {
+                "description": "CABLE CALIBRE 10 AWG COLOR VERDE THW-LLS INDIANA",
+                "quantity": 16.2,
+                "unit_cost": 18.05,
+                "total": 292.41,
+                "is_supplies": false,
+                "display_order": 20
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 0.5,
+                "unit_cost": 1479.6,
+                "total": 739.8,
+                "is_supplies": true,
+                "display_order": 21
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 4438.74,
+              "integrated_unit_cost": 7363.47,
+              "integrated_total_cost": 14726.93
+            },
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "name": "MEJORA EN SUBESTACION",
+        "display_order": 4,
+        "items": [
+          {
+            "item_number": 21,
+            "description": "CONSTRUCCION DE NICHO O MURETE A BASE DE BLOCK, EMPLASTES Y PINTURA PARA MONTAJE DE TABLERO GENERAL DE SUBESTACION. INCLUYE FRENTE DE HERRERIA CON PUERTAS PARA GUARDA Y PROTECCION.",
+            "unit": "PZA",
+            "quantity": 1,
+            "crew_group_code": "GP3",
+            "labor_hours_per_unit": 48,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 30,
+            "materials": [
+              {
+                "description": "MATERIALES NICHO",
+                "quantity": 1,
+                "unit_cost": 3448.28,
+                "total": 3448.28,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "PUERTAS",
+                "quantity": 1,
+                "unit_cost": 5172.41,
+                "total": 5172.41,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 431.03,
+                "total": 431.03,
+                "is_supplies": true,
+                "display_order": 3
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 9051.72,
+              "integrated_unit_cost": 28220.54,
+              "integrated_total_cost": 28220.54
+            },
+            "display_order": 1
+          },
+          {
+            "item_number": 22,
+            "description": "SUMINISTROS, MONTAJE E INSTALACION DE TABLERO DE DISTRIBUCION GENERAL TIPO I LINE, 600 A, 3F-4H, NEMA 1, MARCA SQD. INCLUYE INTERRUPTORES TERMOMAGNETICOS PARA CONTROL Y PROTECCION INDEPENDIENTE DE CIRCUITOS ALIMENTADORES (CONTENEDOR, BODEGA, TALLER, CUARTOS FRIOS); ACOMODOS, ACARREOS, CONEXIONES, ADECUACION DE CIRCUITOS ALIMENTADORES Y LO NECCESARIO PARA SU CORRECTA EJECUCION.",
+            "unit": "LOTE",
+            "quantity": 1,
+            "crew_group_code": "GP2",
+            "labor_hours_per_unit": 30,
+            "machinery_type_code": null,
+            "machinery_hours_per_unit": 0,
+            "indutifin_pct": 25,
+            "materials": [
+              {
+                "description": "TABLERO I LINE ML600102B",
+                "quantity": 1,
+                "unit_cost": 42729,
+                "total": 42729,
+                "is_supplies": false,
+                "display_order": 1
+              },
+              {
+                "description": "INTERRUPTOR I LINE 100 A hda 36100",
+                "quantity": 2,
+                "unit_cost": 7225,
+                "total": 14450,
+                "is_supplies": false,
+                "display_order": 2
+              },
+              {
+                "description": "INTERRUPTOR I LINE 150 A hda 36150",
+                "quantity": 1,
+                "unit_cost": 11150,
+                "total": 11150,
+                "is_supplies": false,
+                "display_order": 3
+              },
+              {
+                "description": "INTERRUPTOR I LINE 200 A",
+                "quantity": 2,
+                "unit_cost": 17500,
+                "total": 35000,
+                "is_supplies": false,
+                "display_order": 4
+              },
+              {
+                "description": "TAQUETES TIPO Z",
+                "quantity": 8,
+                "unit_cost": 20,
+                "total": 160,
+                "is_supplies": false,
+                "display_order": 5
+              },
+              {
+                "description": "ESPARRAGO",
+                "quantity": 2,
+                "unit_cost": 100,
+                "total": 200,
+                "is_supplies": false,
+                "display_order": 6
+              },
+              {
+                "description": "SINCHOS PLASTICOS",
+                "quantity": 30,
+                "unit_cost": 2.5,
+                "total": 75,
+                "is_supplies": false,
+                "display_order": 7
+              },
+              {
+                "description": "JUEGO DE TUERCAS, RONDANAS PLANAS Y DE PRESION",
+                "quantity": 8,
+                "unit_cost": 10,
+                "total": 80,
+                "is_supplies": false,
+                "display_order": 8
+              },
+              {
+                "description": "CINTA AISLANTE",
+                "quantity": 1,
+                "unit_cost": 150,
+                "total": 150,
+                "is_supplies": false,
+                "display_order": 9
+              },
+              {
+                "description": "JGO SEÑALETICA",
+                "quantity": 1,
+                "unit_cost": 200,
+                "total": 200,
+                "is_supplies": false,
+                "display_order": 10
+              },
+              {
+                "description": "INSUMOS",
+                "quantity": 1,
+                "unit_cost": 1041.94,
+                "total": 1041.94,
+                "is_supplies": true,
+                "display_order": 11
+              }
+            ],
+            "_calculated": {
+              "material_cost_per_unit": 105235.94,
+              "integrated_unit_cost": 119859.21,
+              "integrated_total_cost": 119859.21
+            },
+            "display_order": 2
+          }
+        ]
+      }
+    ],
+    "_calculated_totals": {
+      "subtotal": 594155.67,
+      "iva": 95064.91,
+      "total": 689220.57,
+      "amount_in_words": "SON SEISCIENTOS OCHENTA Y NUEVE MIL DOSCIENTOS VEINTE PESOS 57/100 M.N."
+    }
+  }
+}
